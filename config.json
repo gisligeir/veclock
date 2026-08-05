@@ -1,0 +1,10 @@
+{
+  "open": "10:00",
+  "close": "20:00",
+  "intervalMin": 15,
+  "totalityUTC": "2026-08-12T17:48:00Z",
+  "exceptions": [
+    { "date": "2026-12-24", "close": "14:00" },
+    { "date": "2026-12-25", "closed": true }
+  ]
+}
